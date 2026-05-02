@@ -1,0 +1,537 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Agung Permana | Portfolio</title>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;500;700;900&display=swap" rel="stylesheet">
+
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+<div id="lightbox" onclick="closeLightbox()">
+  <img id="lightbox-img">
+</div>
+<!-- NAV -->
+<nav>
+  <div><b>AGUNG</b></div>
+  <div>
+    <a href="#home">Home</a>
+    <a href="#about">About</a>
+    <a href="#skill">Skill</a>
+    <a href="#cert">Sertifikat</a>
+  </div>
+</nav>
+
+<!-- HERO -->
+<section class="hero section" id="home">
+  <div class="hero-text">
+    <h1>Hi, I'm <span>Agung Dwi Permana</span></h1>
+    <p id="typing"></p>
+
+    <div class="hero-btns">
+      <a href="mailto:jendraleaglers@gmail.com" class="btn">Email Me</a>
+      <a href="https://www.instagram.com/ag_zero?igsh=bW9mam5nOXpxb2xn" target="_blank" class="btn">Instagram</a>
+    </div>
+  </div>
+<div class="hero-img">
+  <div class="tilt-card">
+    <img src="gambar/ag5.jpeg" alt="Agung">
+  </div>
+</div>
+
+    <div class="glow"></div>
+  </div>
+</section>
+<!-- ABOUT -->
+<section id="about" class="grid section">
+
+  <!-- TEXT -->
+  <div>
+    <div class="title">ABOUT ME</div>
+
+    <div class="block about-text">
+
+      <p>
+        Saya adalah <b>atlet</b> sekaligus <b>entrepreneur muda</b> yang tumbuh dari dunia olahraga, khususnya basket.
+        Dari perjalanan ini, saya membangun <b>disiplin, konsistensi, dan mental yang kuat</b> dalam menghadapi tekanan.
+      </p>
+
+      <br>
+
+      <p>
+        Pernah dipercaya sebagai <b>Ketua Tim Basket</b> dan aktif di dunia <b>boxing</b>, yang membentuk saya menjadi pribadi yang
+        lebih fokus, tenang, dan cepat mengambil keputusan di situasi sulit.
+      </p>
+
+      <br>
+
+      <p>
+        Di luar dunia olahraga, saya mengembangkan bisnis di bidang <b>kuliner</b> dan <b>fashion</b>,
+        mulai dari operasional hingga membangun strategi branding.
+      </p>
+
+      <br>
+
+      <p>
+        Saat ini saya fokus berkembang sebagai pribadi yang menggabungkan <b>mindset atlet, bisnis, dan teknologi</b>
+        untuk menciptakan dampak yang lebih besar di masa depan.
+      </p>
+
+    </div>
+  </div>
+
+  <!-- FOTO -->
+  <div class="about-photo">
+    <img src="gambar/ag3.jpeg" alt="profile">
+  </div>
+
+</section>
+
+
+<!-- SKILL -->
+<section id="skill" class="section">
+  <div class="title">SKILL</div>
+
+  <div class="skills">
+
+    <div class="skill-card">
+      <div class="icon">👑</div>
+      <h3>Leadership</h3>
+      <p>Kemampuan memimpin tim dengan percaya diri dan tanggung jawab.</p>
+    </div>
+
+    <div class="skill-card">
+      <div class="icon">⚡</div>
+      <h3>Discipline</h3>
+      <p>Konsisten dalam latihan, target, dan pengembangan diri.</p>
+    </div>
+
+    <div class="skill-card">
+      <div class="icon">🏀</div>
+      <h3>Basketball IQ</h3>
+      <p>Pemahaman strategi, timing, dan pengambilan keputusan di lapangan.</p>
+    </div>
+
+    <div class="skill-card">
+      <div class="icon">📊</div>
+      <h3>Business Strategy</h3>
+      <p>Mengembangkan usaha dari nol hingga bisa berjalan stabil.</p>
+    </div>
+
+    <div class="skill-card">
+      <div class="icon">🗣️</div>
+      <h3>Communication</h3>
+      <p>Berkomunikasi efektif dalam tim maupun dengan pelanggan.</p>
+    </div>
+
+    <div class="skill-card">
+      <div class="icon">🧠</div>
+      <h3>Problem Solving</h3>
+      <p>Cepat menemukan solusi dalam tekanan situasi sulit.</p>
+    </div>
+
+  </div>
+</section><!-- SERTIFIKAT -->
+<section id="cert" class="section">
+  <div class="title">SERTIFIKAT</div>
+
+  <div class="cert">
+
+    <!-- 1 -->
+    <div class="cert-card">
+  <img src="gambar/jugernaux.jpeg" alt="Juggernauts Series 3" onclick="openLightbox(this)">
+      <div class="cert-info">
+        <h3>Juggernauts Series 3</h3>
+        <p>
+          Partisipasi dalam Combat Sport Event<br>
+          Juggernauts Series.3<br><br>
+
+          📍 Royal Mini Soccer Hall, Cikampek<br>
+          📅 30 November 2025<br><br>
+
+          Telah berhasil menjadi <b>Juara ke- (isi posisi)</b><br><br>
+
+          Founder: Bias Almasih
+        </p>
+      </div>
+    </div>
+
+    <!-- 2 (PHOENIX) -->
+    <div class="cert-card">
+      <img src="gambar/fightphoenix.jpeg" alt="Juggernauts Series 3" onclick="openLightbox(this)">
+      <div class="cert-info">
+        <h3>Certificate of Appreciation</h3>
+        <p>
+          <b>Fighter of Phoenix Combat Sport</b><br><br>
+
+          Grand Amateur Boxing Event<br>
+          Phoenix Combat Sport<br><br>
+
+          📍 Cibul<br>
+          📅 1 February 2026<br><br>
+
+          Dedication and contribution to the spirit of fair play<br>
+          have been truly appreciated.<br><br>
+
+          President of Phoenix Combat
+        </p>
+      </div>
+    </div>
+
+    <!-- 3 (MUAYTHAI BARU) -->
+    <div class="cert-card">
+     <img src="gambar/rokie.jpeg" alt="Juggernauts Series 3" onclick="openLightbox(this)">
+      <div class="cert-info">
+        <h3>Rookie Fight Karawang #3</h3>
+        <p>
+          <b>Sertifikat Penghargaan</b><br><br>
+
+          Diberikan kepada <b>Muaythai Indonesia</b><br>
+          atas partisipasi dalam kejuaraan<br>
+          Muaythai & Freestyle Boxing<br><br>
+
+          Antar pelajar dan umum<br><br>
+
+          📍 Ganesha Arena<br>
+          📅 14–15 Februari 2026
+        </p>
+      </div>
+    </div>
+
+    <!-- 4 (IREGAM) -->
+    <div class="cert-card">
+ <img src="gambar/iregam.jpeg" alt="Juggernauts Series 3" onclick="openLightbox(this)">
+      <div class="cert-info">
+        <h3>Iregam FC Appreciation</h3>
+        <p>
+          Tim IREGAM FC<br><br>
+
+          Telah menunjukkan semangat juang dan kebersamaan yang luar biasa.<br><br>
+
+          Terima kasih sudah memberikan yang terbaik di lapangan.<br>
+          Hasil bukanlah segalanya.<br><br>
+
+        </p>
+      </div>
+    </div>
+
+  </div>
+</section><!-- SPOTIFY -->
+<section id="music" class="section">
+
+  <div class="title">MY PLAYLIST</div>
+
+  <!-- GENRE BUTTON -->
+  <div class="genre-tabs">
+
+    <button class="genre-btn active" onclick="setGenre('fight')">🥊 Fight Mode</button>
+    <button class="genre-btn" onclick="setGenre('chill')">🌙 Chill Mode</button>
+    <button class="genre-btn" onclick="setGenre('focus')">🧠 Focus Mode</button>
+
+  </div>
+
+  <!-- PLAYER -->
+  <div id="spotify-container" class="spotify-box">
+
+    <!-- default isi -->
+    <iframe id="track1"
+      src="https://open.spotify.com/embed/track/1bjeWoagtHmUKputLVyDxQ"
+      width="100%" height="152" frameborder="0"
+      allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture"
+      loading="lazy">
+    </iframe>
+
+    <iframe id="track2"
+      src="https://open.spotify.com/embed/track/7016fRgPW6LoYsuBIjgfVr"
+      width="100%" height="152" frameborder="0"
+      allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture"
+      loading="lazy">
+    </iframe>
+
+    <iframe id="track3"
+      src="https://open.spotify.com/embed/track/1qHddOZ7pwtmOsw0RmlKFx"
+      width="100%" height="152" frameborder="0"
+      allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture"
+      loading="lazy">
+    </iframe>
+
+  </div>
+
+</section>
+<!-- LIGHTBOX -->
+<div id="lightbox" onclick="closeImg()">
+  <img id="lightbox-img">
+</div><!-- CONTACT -->
+<section class="section contact-section" id="contact">
+  <div class="title">CONTACT ME</div>
+
+  <div class="block contact-text">
+    Punya project, kolaborasi, atau kerja sama bisnis? Kirim pesan di bawah ini.
+  </div>
+
+  <form class="contact-form" action="mailto:jendraleaglers@gmail.com" method="post" enctype="text/plain">
+
+    <input type="text" name="name" placeholder="Nama kamu" required>
+
+    <input type="email" name="email" placeholder="Email kamu" required>
+
+    <textarea name="message" rows="5" placeholder="Tulis pesan kamu..." required></textarea>
+
+    <button type="submit">Send Message</button>
+
+  </form>
+</section>
+  <div id="basketball"></div>
+  <footer class="footer">
+  <div class="footer-inner">
+
+    <div class="footer-brand">
+      <h2>Agung Permana</h2>
+      <p>Athlete • Leader • Entrepreneur</p>
+    </div>
+
+    <div class="footer-nav">
+      <a href="#home">Home</a>
+      <a href="#about">About</a>
+      <a href="#skill">Skill</a>
+      <a href="#cert">Sertifikat</a>
+      <a href="#music">Music</a>
+      <a href="#contact">Contact</a>
+    </div>
+
+    <div class="footer-social">
+      <a href="mailto:jendraleaglers@gmail.com">Email</a>
+      <a href="https://www.instagram.com/ag_zero?igsh=bW9mam5nOXpxb2xn" target="_blank">Instagram</a>
+    </div>
+
+    <div class="footer-bottom">
+      © 2026 Agung Permana — Built with discipline & passion.
+    </div>
+
+  </div>
+</footer>
+<script src="https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.min.js"></script>
+
+<script>
+gsap.registerPlugin(ScrollTrigger);
+
+/* ===== SCROLL ANIMATION ===== */
+gsap.utils.toArray(".section").forEach(sec=>{
+  gsap.fromTo(sec,
+    {opacity:0, y:80},
+    {
+      opacity:1,
+      y:0,
+      duration:1,
+      scrollTrigger:{
+        trigger:sec,
+        start:"top 85%"
+      }
+    }
+  );
+});
+
+/* ===== TYPING ===== */
+const text = "Athlete • Leader • Entrepreneur";
+let i = 0;
+const el = document.getElementById("typing");
+
+function typing(){
+  if(!el) return;
+
+  if(i <= text.length){
+    el.innerHTML = text.slice(0,i) + "|";
+    i++;
+    setTimeout(typing,55);
+  }
+}
+typing();
+</script>
+
+<script>
+window.addEventListener("load", () => {
+
+// ===== SCENE =====
+const scene = new THREE.Scene();
+const camera = new THREE.PerspectiveCamera(75,1,0.1,1000);
+camera.position.z = 3;
+
+// ===== RENDERER =====
+const renderer = new THREE.WebGLRenderer({
+  alpha:true,
+  antialias:true
+});
+
+renderer.setSize(220,220);
+
+const container = document.getElementById("basketball");
+if(!container) return;
+
+container.appendChild(renderer.domElement);
+
+// ===== LIGHT =====
+const light = new THREE.PointLight(0xff6a00,2);
+light.position.set(5,5,5);
+scene.add(light);
+
+scene.add(new THREE.AmbientLight(0xffffff,0.5));
+
+// ===== TEXTURE BASKETBALL =====
+const canvas = document.createElement("canvas");
+canvas.width = 512;
+canvas.height = 512;
+
+const ctx = canvas.getContext("2d");
+
+ctx.fillStyle = "#e07a1a";
+ctx.fillRect(0,0,512,512);
+
+ctx.strokeStyle = "#2b1205";
+ctx.lineWidth = 10;
+
+// circle
+ctx.beginPath();
+ctx.arc(256,256,240,0,Math.PI*2);
+ctx.stroke();
+
+// lines
+ctx.beginPath();
+ctx.moveTo(256,0);
+ctx.lineTo(256,512);
+ctx.stroke();
+
+ctx.beginPath();
+ctx.moveTo(0,256);
+ctx.quadraticCurveTo(256,180,512,256);
+ctx.stroke();
+
+ctx.beginPath();
+ctx.moveTo(0,256);
+ctx.quadraticCurveTo(256,330,512,256);
+ctx.stroke();
+
+const texture = new THREE.CanvasTexture(canvas);
+
+// ===== BALL =====
+const ball = new THREE.Mesh(
+  new THREE.SphereGeometry(1,64,64),
+  new THREE.MeshStandardMaterial({map:texture})
+);
+
+scene.add(ball);
+
+// ===== ANIMATION =====
+function animate(){
+  requestAnimationFrame(animate);
+
+  ball.rotation.y += 0.02;
+  ball.rotation.x += 0.01;
+
+  renderer.render(scene,camera);
+}
+
+animate();
+
+});
+</script>
+<script>
+function openImg(img){
+  document.getElementById("lightbox").style.display = "flex";
+  document.getElementById("lightbox-img").src = img.src;
+}
+
+function closeImg(){
+  document.getElementById("lightbox").style.display = "none";
+}
+</script>
+<script>
+function openLightbox(img){
+  const lightbox = document.getElementById("lightbox");
+  const lightboxImg = document.getElementById("lightbox-img");
+
+  lightbox.style.display = "flex";
+  lightboxImg.src = img.src;
+}
+
+function closeLightbox(){
+  document.getElementById("lightbox").style.display = "none";
+}
+</script>
+<script>
+const card = document.querySelector(".tilt-card");
+
+document.addEventListener("mousemove", (e) => {
+  const x = (window.innerWidth / 2 - e.pageX) / 25;
+  const y = (window.innerHeight / 2 - e.pageY) / 25;
+
+  card.style.transform = `rotateY(${x}deg) rotateX(${y}deg)`;
+});
+
+document.addEventListener("mouseleave", () => {
+  card.style.transform = "rotateY(0deg) rotateX(0deg)";
+});
+</script>
+<script>
+window.addEventListener("scroll", () => {
+  const img = document.querySelector(".hero-img");
+  let scrollY = window.scrollY;
+
+  img.style.transform = `translateY(${scrollY * 0.2}px) scale(${1 + scrollY * 0.0003})`;
+});
+</script>
+<script>
+
+/* ===== GENRE SPOTIFY ===== */
+function setGenre(type, el) {
+  const btns = document.querySelectorAll(".genre-btn");
+  btns.forEach(b => b.classList.remove("active"));
+
+  // safety biar ga error kalau el undefined
+  if (el) el.classList.add("active");
+
+  const tracks = document.querySelectorAll("#spotify-container iframe");
+
+  const playlist = {
+    fight: [
+      "https://open.spotify.com/embed/track/1bjeWoagtHmUKputLVyDxQ",
+      "https://open.spotify.com/embed/track/7016fRgPW6LoYsuBIjgfVr",
+      "https://open.spotify.com/embed/track/1qHddOZ7pwtmOsw0RmlKFx"
+    ],
+    chill: [
+      "https://open.spotify.com/embed/track/5pMPNxZz50iup8cXchRHxm",
+      "https://open.spotify.com/embed/track/7eJMfftS33KTjuF7lTsMCx",
+      "https://open.spotify.com/embed/track/1qHddOZ7pwtmOsw0RmlKFx"
+    ],
+    focus: [
+      "https://open.spotify.com/embed/track/7016fRgPW6LoYsuBIjgfVr",
+      "https://open.spotify.com/embed/track/1bjeWoagtHmUKputLVyDxQ",
+      "https://open.spotify.com/embed/track/7eJMfftS33KTjuF7lTsMCx"
+    ]
+  };
+
+  tracks.forEach((track, index) => {
+    track.src = playlist[type][index];
+  });
+}
+</script>
+<script>
+document.getElementById("contactForm").addEventListener("submit", function(e){
+  e.preventDefault();
+
+  const status = document.getElementById("statusMsg");
+  status.innerText = "Mengirim pesan...";
+
+  setTimeout(() => {
+    status.innerText = "Pesan berhasil terkirim (simulasi).";
+    status.style.color = "#ff6a00";
+
+    this.reset();
+  }, 1200);
+});
+</script>
+</body>
+</html>
